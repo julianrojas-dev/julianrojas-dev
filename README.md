@@ -19,6 +19,19 @@ I'm passionate about software engineering, artificial intelligence, and building
 
 I'm currently focused on strengthening my programming skills, exploring new technologies, and developing projects that turn ideas into practical applications.
 
+
+### 💻 Tech Stack
+
+**Programming Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+Currently building my programming foundations in C++ and Python.
+
+
 ### 🎯 Current Goals
 
 - Strengthen my foundations in Computer Science.
