@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="URL_DE_TU_IMAGEN" width="100%" />
+</div>
 <h1 align="center">Hi, I'm Julián Rojas 👋</h1>
 
 <h3 align="center">
